@@ -60,4 +60,5 @@ EMAIL_PASS=your_email_password
 ## Testing
 
 You can use Postman or any API testing tool to test the APIs.
+![image alt](https://github.com/prdeepkum1/Authentication-System/blob/aede5c8171d52c5ec19bc553ed52a59c3395e00f/Screenshot%202026-07-10%20160311.png)
 
